@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4d980747fbc9af40e4a9b4ebd7ead7ed",
+    "content-hash": "0ffe56df3588e4ffc40a2d1c63324481",
     "packages": [
         {
             "name": "ajthinking/archetype",
@@ -9223,16 +9223,16 @@
         },
         {
             "name": "thoughtco/shopify",
-            "version": "dev-main",
+            "version": "v9.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thoughtco/shopify.git",
-                "reference": "db8db0e"
+                "reference": "db8db0e0da8481f2d8df8678bed4ad4f5c2baf09"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thoughtco/shopify/zipball/db8db0e",
-                "reference": "db8db0e",
+                "url": "https://api.github.com/repos/thoughtco/shopify/zipball/db8db0e0da8481f2d8df8678bed4ad4f5c2baf09",
+                "reference": "db8db0e0da8481f2d8df8678bed4ad4f5c2baf09",
                 "shasum": ""
             },
             "require": {
@@ -9252,7 +9252,6 @@
                 "phpunit/phpunit": "^11.0 || ^12.0",
                 "spatie/laravel-ray": "*"
             },
-            "default-branch": true,
             "type": "library",
             "extra": {
                 "laravel": {
@@ -9288,10 +9287,10 @@
             "description": "A Shopify Addon for Statamic",
             "support": {
                 "issues": "https://github.com/thoughtco/shopify/issues",
-                "source": "https://github.com/thoughtco/shopify/tree/main"
+                "source": "https://github.com/thoughtco/shopify/tree/v9.3.0"
             },
             "time": "2026-11-26T12:29:31+00:00",
-            "published-time": "2026-11-26T12:29:37+00:00"
+            "published-time": "2026-11-30T09:52:26+00:00"
         },
         {
             "name": "tijsverkoyen/css-to-inline-styles",
@@ -12697,18 +12696,9 @@
             "published-time": "2025-12-08T11:19:39+00:00"
         }
     ],
-    "aliases": [
-        {
-            "package": "thoughtco/shopify",
-            "version": "dev-main",
-            "alias": "9.2.0",
-            "alias_normalized": "9.2.0.0"
-        }
-    ],
+    "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {
-        "thoughtco/shopify": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
